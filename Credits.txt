@@ -1,0 +1,7 @@
+Capybara model: https://assetstore.unity.com/packages/3d/characters/animals/cute-magic-capybara-cube-animals-free-414172
+T-Rex model: https://assetstore.unity.com/packages/3d/characters/animals/cute-magic-t-rex-cube-dinosaurs-pack-free-405444
+Grass model: https://assetstore.unity.com/packages/3d/environments/smm-stylized-grass-184975
+Music: https://open.spotify.com/track/05csA2fvrTSKOihJSvr22m?si=c26e1d55150f47d5
+Win sound effect: https://pixabay.com/sound-effects/people-children-saying-yay-praise-and-worship-jesus-299607/
+Lose sound effect: https://www.myinstants.com/en/instant/womp-womp-womp-55094/
+Kill sound effect: https://pixabay.com/sound-effects/film-special-effects-lancer-splat-sound-effect-deltarune-604614/
