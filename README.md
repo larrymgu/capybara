@@ -1,1 +1,1 @@
-You're a capybara and must kill all the t-rexes! Made with Unity and C#
+You're a capybara and must kill all the T-rexes! Made with Unity and C#
